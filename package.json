@@ -1,0 +1,17 @@
+{
+  "name": "beehiiv-clone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hivelet: an educational clone of beehiiv (newsletter editor, subscriber list, sends with A/B subject tests, referral program)",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev:api": "npm run dev -w server",
+    "dev:web": "npm run dev -w client",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client && tsc -p tsconfig.json",
+    "build": "npm run build -w client"
+  },
+  "license": "MIT",
+  "engines": { "node": "24.x" }
+}
